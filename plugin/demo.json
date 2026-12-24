@@ -1,0 +1,85 @@
+{
+  "title": "Big Two-Hearted River",
+  "author": "Ernest Hemingway",
+  "chapters": [
+    {
+      "title": "Part I",
+      "paragraphs": [
+        "The train went on up the track out of sight, around one of the hills of burnt timber.",
+        "Nick sat down on the bundle of canvas and bedding the baggage man had pitched out of the door of the baggage car.",
+        "There was no town, nothing but the rails and the burned-over country.",
+        "The thirteen saloons that had lined the one street of Seney had not left a trace.",
+        "The foundations of the Mansion House hotel stuck up above the ground.",
+        "The stone was chipped and split by the fire.",
+        "It was all that was left of the town of Seney.",
+        "Even the surface had been burned off the ground."
+      ]
+    }
+  ],
+  "help": [
+    {
+      "chunks": "The train|went on up the track|out of sight,|around one of the hills|of burnt timber.",
+      "vocab": "went on → kept going\nout of sight → where you can no longer see it\nburnt timber → trees that have burned",
+      "simple": "The train kept going along the track. It went around a hill covered with burned trees, and Nick could no longer see it.",
+      "zh": "火车沿着铁轨继续往前开，绕过一座满是焦木的山丘，消失在视野里。",
+      "grammar": "先读 The train went on，火车继续往前开。up the track 交代路线，out of sight 交代结果。逗号后再补一笔，火车绕过了哪儿。",
+      "context": "视线留在原地，跟着火车走了一段，直到山丘把它挡住。接下来，读者和尼克一起看这片烧过的土地。"
+    },
+    {
+      "chunks": "Nick sat down|on the bundle|of canvas and bedding|the baggage man had pitched|out of the door of the baggage car.",
+      "vocab": "bundle → things tied or wrapped together\ncanvas → thick, strong cloth\nbedding → blankets and other things you sleep in\npitched → threw\nbaggage car → the part of a train that carries luggage",
+      "simple": "A man who worked on the train had thrown a bundle out through the train door. It held thick cloth and things for sleeping. Nick sat down on it.",
+      "zh": "尼克在那捆帆布和铺盖上坐了下来。先前，行李员从行李车厢门里把这捆东西扔了出来。",
+      "grammar": "读到 bedding，尼克坐在哪儿已经说清楚了。接着可以在 the baggage man 前补一个 that，后半句说明这捆东西是行李员扔出来的。had pitched 表示先扔，后坐。",
+      "context": "把镜头从远去的火车移到尼克身边。刚从车上扔下来的行李，现在成了他的座位。"
+    },
+    {
+      "chunks": "There was no town,|nothing but the rails|and the burned-over country.",
+      "vocab": "nothing but → only\nrails → the two long metal bars a train runs on\nburned-over country → land that a fire has passed through",
+      "simple": "The town was gone. All Nick could see were the train tracks and the land that had burned.",
+      "zh": "镇子没了，眼前只剩下铁轨和一片过了火的土地。",
+      "grammar": "There was no town 已经是完整的一句。逗号后用 nothing but 引出仅剩的两样东西，the rails 和 the burned-over country。",
+      "context": "这里的 country 指眼前的一片土地。上一句还有人和行李，这一句把目光放远，才发现连镇子都看不见了。"
+    },
+    {
+      "chunks": "The thirteen saloons|that had lined the one street of Seney|had not left a trace.",
+      "vocab": "saloons → bars where people drank alcohol\nlined the street → stood in a row along the street\nnot left a trace → left no sign that they had ever been there",
+      "simple": "Seney had just one street. Thirteen bars once stood along it. Now there was no sign of them.",
+      "zh": "塞尼镇唯一的街道上，曾经沿街开着十三家酒馆，如今连一点痕迹也没留下。",
+      "grammar": "先抓住 The thirteen saloons，再读到 that，知道接下来要补充这些酒馆从前在哪儿。读到 had not left 时，接回开头的十三家酒馆，就能看出它们如今怎样了。",
+      "context": "十三家酒馆，一条街。具体的数字让人能想象从前的街景，读到 a trace 时，眼前又空了。"
+    },
+    {
+      "chunks": "The foundations|of the Mansion House hotel|stuck up|above the ground.",
+      "vocab": "foundations → the base that holds up a building\nstuck up → rose above the surface",
+      "simple": "Nick could see the base of the Mansion House hotel. Part of it rose above the ground.",
+      "zh": "曼申豪斯旅馆的地基露出了地面。",
+      "grammar": "of the Mansion House hotel 说明是哪座建筑的地基。读到 stuck up 时，做这个动作的是开头的 foundations。stuck 是 stick 的过去式。",
+      "context": "Mansion House 是旅馆名。酒馆已经无迹可寻，旅馆却还留下了一点看得见的东西。"
+    },
+    {
+      "chunks": "The stone|was chipped and split|by the fire.",
+      "vocab": "chipped → had small pieces broken off\nsplit → cracked or broke apart",
+      "simple": "The fire cracked the stone. Small pieces broke off.",
+      "zh": "大火把石头烧得崩了角，裂开了缝。",
+      "grammar": "chipped 和 split 共用前面的 was。先看石头受损的两种样子，再由 by the fire 得知原因。",
+      "context": "The stone 承接上句的旅馆地基。视线从整座地基移到石块上，连石头都留下了火烧的痕迹。"
+    },
+    {
+      "chunks": "It was all|that was left|of the town of Seney.",
+      "vocab": "all that was left → the only thing that remained",
+      "simple": "Only the damaged stone base of the hotel remained. The rest of Seney was gone.",
+      "zh": "这就是整个塞尼镇仅剩的东西了。",
+      "grammar": "It 指上文提到的石砌地基。all that was left 可以连在一起读，意思是“剩下的一切”。最后的 of the town of Seney 补充说明是哪里剩下的。",
+      "context": "前面说镇子没了，这里让人看清还剩下多少。整座镇子，最后只看得到旅馆的残基。"
+    },
+    {
+      "chunks": "Even the surface|had been burned off|the ground.",
+      "vocab": "even → used to point out something surprising\nburned off → removed by fire\nsurface → the top layer",
+      "simple": "The fire had even burned away the top layer of the ground.",
+      "zh": "就连地面最上面那一层也给烧掉了。",
+      "grammar": "把 burn A off B 理解成“把 A 从 B 上烧掉”。这里 A 是 the surface，B 是 the ground。had been burned off 表示尼克到达时，表层已经被烧掉了。",
+      "context": "Even 把目光从建筑遗迹引到脚下。火烧掉了镇上的房子，连地表也没能幸免。"
+    }
+  ]
+}

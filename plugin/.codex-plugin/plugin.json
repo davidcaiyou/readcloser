@@ -1,0 +1,7 @@
+{
+ "name":"english-reader",
+ "version":"0.5.4",
+ "description":"随句读，随时精读。ReadCloser — Read freely. Look closer. 阅读本地 EPUB，按需分块、释词与追问。",
+ "skills":"./skills/",
+ "interface":{"displayName":"随句读 · ReadCloser","shortDescription":"随句读，随时精读。 Read freely. Look closer.","defaultPrompt":["打开随句读，继续读上次的书。","Open ReadCloser and resume my book."]}
+}

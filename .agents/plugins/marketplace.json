@@ -1,0 +1,5 @@
+{
+ "name":"caiyou-reading",
+ "interface":{"displayName":"本地阅读工具"},
+ "plugins":[{"name":"english-reader","source":{"source":"local","path":"./plugin"},"policy":{"installation":"AVAILABLE","authentication":"ON_INSTALL"},"category":"Productivity"}]
+}

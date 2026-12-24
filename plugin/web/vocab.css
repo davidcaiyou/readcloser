@@ -1,0 +1,54 @@
+::highlight(saved-word){text-decoration:underline dashed var(--green);color:var(--green)}
+#vocabulary[open]{display:flex;flex-direction:column;width:min(94vw,670px);height:min(86dvh,760px);overflow:hidden;padding:20px 25px}
+#vocabulary .row{margin-bottom:6px}
+.v-tabs,.v-filters,.v-head,.v-export{display:flex;gap:10px;align-items:center}
+.v-tabs{padding-bottom:12px}
+.v-tabs button[aria-pressed=true],.v-star[aria-pressed=true]{background:var(--soft);color:var(--green)}
+.v-filters{padding-bottom:16px;border-bottom:1px solid var(--line)}
+.v-filters>*{background:var(--paper);color:var(--ink);border:1px solid var(--line);border-radius:9px;padding:9px 11px;font:inherit;font-size:14px;min-width:0}
+.v-filters select{width:34%;text-overflow:ellipsis}
+#vocabRows{min-height:0;overflow:auto;overscroll-behavior:contain;flex:1;scrollbar-gutter:stable}
+.v-entry{position:relative;border-bottom:1px solid var(--line);overflow-wrap:anywhere}
+.v-entry:last-child{border-bottom:none}
+.v-star{color:var(--green);white-space:nowrap;padding:5px 9px;min-height:34px;border:1px solid var(--line);margin-left:auto;font-size:13px}
+.v-entry .v-star{position:absolute;right:2px;top:16px}
+.v-entry summary{padding:16px 120px 16px 1px;cursor:pointer;color:var(--green)}
+.v-lemma{font:23px/1.4 Georgia,serif;color:var(--green);overflow-wrap:anywhere}
+.v-entry .v-lemma{margin-right:12px}
+.v-head{flex-wrap:wrap;row-gap:5px}
+.v-ipa{display:inline-block;max-width:100%;overflow-wrap:anywhere;color:var(--ink);font:16px/1.5 system-ui,sans-serif}
+.v-ipa:empty{display:none}
+.v-ipa::before{content:var(--ipa-label,'美 ');color:var(--mute);font-size:12px}
+.v-entry .v-ipa{margin-right:12px}
+.v-preview{color:var(--mute);font-size:14px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;margin-top:3px}
+.v-entry details[open] .v-preview{display:none}
+.v-example{padding:13px 16px;background:var(--paper);border-left:3px solid var(--soft);border-radius:0 10px 10px 0;margin-bottom:14px;overflow-wrap:anywhere}
+.v-quote{font:19px/1.6 Georgia,serif}
+.v-quote mark{background:var(--soft);color:var(--green);border-radius:4px}
+.v-gloss{white-space:pre-wrap;margin-top:6px;font-size:14px}
+.v-jump{font-size:13px;color:var(--green);text-align:left;padding:5px 3px;min-height:28px;margin-top:7px;max-width:100%;overflow-wrap:anywhere}
+.v-export{border-top:1px solid var(--line);padding-top:12px;gap:4px}
+.v-export button{font-size:13px;color:var(--green);padding:6px 8px}
+#vocabInfo,.v-empty,.v-error{color:var(--mute);font-size:13px;overflow-wrap:anywhere}
+#vocabInfo{margin-right:auto;max-height:80px;overflow:auto}
+.v-empty{max-width:300px;margin:12vh auto 0;font-size:15px;text-align:center;line-height:2}
+#vocabLookup{padding:12px 0;margin-bottom:10px;border-block:1px solid var(--line);scroll-margin-top:90px}
+.v-head small{white-space:nowrap}
+.v-prior summary{margin-top:10px;color:var(--green);cursor:pointer;font-size:14px}
+.v-prior[open] summary{margin-bottom:9px}
+@media(min-width:900px) and (max-width:1030px){
+  header{padding-inline:14px}
+  nav{gap:2px}
+  nav button,#import{padding-inline:8px}
+}
+@media(max-width:480px){
+  header{padding-inline:10px}
+  header strong{font-size:13px;letter-spacing:0}
+  header strong svg,#import svg{display:none}
+  nav button,#import{padding-inline:6px;font-size:13px}
+  #font{font-size:17px}
+  #vocabulary[open]{padding:12px 14px;max-height:94dvh;height:94dvh}
+  .v-export{flex-wrap:wrap}
+  .v-filters>*{padding-inline:6px;font-size:13px}
+  .v-entry small:not(.v-lang){display:block}
+}

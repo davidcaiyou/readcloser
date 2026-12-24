@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title translate="no">随句读</title>
+<link rel="stylesheet" href="/style.css">
+<script defer src="/i18n.js"></script>
+<script defer src="/languages.js"></script>
+<script defer src="/app.js"></script>
+<link rel="stylesheet" href="/vocab.css">
+<script defer src="/vocab.js"></script>
+<link rel="stylesheet" href="/companion.css">
+<script defer src="/companion.js"></script>
+</head>
+<body>
+<svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+<symbol id="book" viewBox="0 0 24 24"><path d="M12 7Q8 3 2 5v14q6-2 10 1 4-3 10-1V5q-6-2-10 2v13M5 8q2-.4 4 1m6 0q2-1.4 4-1"/></symbol>
+<symbol id="plus" viewBox="0 0 24 24"><path d="M4 12h16m-8-8v16"/></symbol>
+<symbol id="list" viewBox="0 0 24 24"><path d="M3 6h1m4 0h13M3 12h1m4 0h13M3 18h1m4 0h13"/></symbol>
+<symbol id="back" viewBox="0 0 24 24"><path d="m15 5-7 7 7 7"/></symbol>
+<symbol id="close" viewBox="0 0 24 24"><path d="m5 5 14 14M19 5 5 19"/></symbol>
+<symbol id="sidebar" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M15 4v16m-8-11 3 3-3 3"/></symbol>
+<symbol id="spark" viewBox="0 0 24 24"><path d="M10 4Q11 12 19 13Q11 14 10 22Q9 14 1 13Q9 12 10 4ZM19 1Q19.5 5 23 5Q19.5 5.5 19 9Q18.5 5.5 15 5Q18.5 5 19 1Z"/></symbol>
+</svg>
+<header>
+<div class="brand"><svg aria-hidden="true"><use href="#book"/></svg>
+<div><strong>随句读</strong><span id="slogan">随句读，随时精读。</span></div></div>
+<nav>
+<button id="library">书架</button>
+<button id="languages" translate="no" aria-haspopup="dialog" disabled>EN → ZH</button>
+<button id="font" aria-label="阅读设置">Aa</button>
+<button class="primary" id="import"><svg><use href="#plus"/></svg>导入 EPUB</button>
+<button id="expand" aria-controls="help" aria-expanded="false" aria-label="展开随句读" title="展开随句读"><svg><use href="#sidebar"/></svg>随句读</button>
+<input id="file" type="file" accept=".epub,application/epub+zip" hidden>
+</nav>
+</header>
+<main>
+<section id="cover">
+<div class="byline"><span id="edition"></span><span id="author" translate="no"></span></div>
+<h1 id="title" translate="no" lang="en">正在打开…</h1>
+</section>
+<h2 id="chapter" translate="no" lang="en"></h2>
+<div class="tip">点击句子分块阅读，点选分块中的单词查看释义</div>
+<article translate="no" lang="en"></article>
+<button id="continue" hidden>继续下一章 →</button>
+</main>
+<footer>
+<button id="directory"><svg><use href="#list"/></svg>目录</button>
+<div class="meter"><span id="count"></span><progress aria-label="章节进度" value="0" max="1"></progress></div>
+<button id="prev" aria-label="上一章"><svg><use href="#back"/></svg></button>
+<button id="next" aria-label="下一章"><svg><use href="#back"/></svg></button>
+</footer>
+<dialog id="languageSettings" translate="no" aria-labelledby="languageTitle">
+<b id="languageTitle" data-label="0"></b>
+<label><span data-label="1"></span><select id="interfaceCode"></select></label>
+<label><span data-label="2"></span><select id="sourceCode"></select></label>
+<label><span data-label="3"></span><select id="targetCode"></select></label>
+<label><span data-label="4"></span><select id="levelCode"></select></label>
+<label><input type="checkbox" id="preferTarget"><span data-label="5"></span></label>
+<div><button id="cancelLanguages" data-label="8"></button><button class="primary" id="applyLanguages" data-label="7"></button></div>
+</dialog>
+<dialog id="menu">
+<div class="row"><b id="label"></b><button class="dismiss" aria-label="关闭"><svg><use href="#close"/></svg></button></div>
+<div id="items"></div>
+</dialog>
+<dialog id="help" aria-label="随句读" class="idle">
+<div class="row">
+<b><svg><use href="#spark"/></svg>随句读</b>
+<small id="status"></small>
+<button class="dismiss" aria-label="取消选句" title="取消选句"><svg><use href="#close"/></svg></button>
+<button id="collapse" aria-controls="help" aria-expanded="true" aria-label="收起随句读" title="收起随句读"><svg><use href="#sidebar"/></svg></button>
+</div>
+<div id="welcome">
+<button id="bookBuddy" type="button" aria-label="帮我挑一句" title="帮我挑一句"></button>
+<b id="buddyPrompt">点我，挑一句试试</b>
+<p id="buddyHint">也可以直接点击左侧的句子，按意群顺读。</p>
+<section id="challenge" hidden>
+<blockquote id="challengeQuote" translate="no" aria-live="polite"></blockquote>
+<div><button id="anotherLine">换一句</button><button id="readTogether" class="primary">一起拆读</button></div>
+</section>
+</div>
+<div id="scroll">
+<div id="modes" translate="no">
+<button data-mode="chunks">分块</button><button data-mode="vocab">词义</button><button data-mode="simple">简易英语</button><button data-mode="zh">中文</button><button data-mode="grammar">语法</button><button data-mode="context">背景</button>
+</div>
+<section id="quote" translate="no" lang="en"></section>
+<div id="output" aria-live="polite"></div>
+</div>
+<form><input id="question" autocomplete="off" required maxlength="500" aria-label="追问" placeholder="关于这句，还想问什么？"><button type="submit">追问 ↑</button></form>
+<div id="actions">
+<button id="previousSentence"><svg aria-hidden="true"><use href="#back"/></svg>上一句</button>
+<button id="nextSentence">下一句<svg aria-hidden="true"><use href="#back"/></svg></button>
+</div>
+</dialog>
+<div id="notice" role="status" hidden></div>
+</body>
+</html>
