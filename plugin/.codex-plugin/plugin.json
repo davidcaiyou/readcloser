@@ -1,7 +1,21 @@
 {
- "name":"english-reader",
- "version":"0.5.4",
- "description":"随句读，随时精读。ReadCloser — Read freely. Look closer. 阅读本地 EPUB，按需分块、释词与追问。",
- "skills":"./skills/",
- "interface":{"displayName":"随句读 · ReadCloser","shortDescription":"随句读，随时精读。 Read freely. Look closer.","defaultPrompt":["打开随句读，继续读上次的书。","Open ReadCloser and resume my book."]}
+  "name": "english-reader",
+  "version": "0.5.5",
+  "description": "随句读，随时精读。ReadCloser — Read freely. Look closer. 阅读本地 EPUB，按需分块、释词与追问。",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "随句读 · ReadCloser",
+    "shortDescription": "Read EPUBs in five languages",
+    "defaultPrompt": [
+      "打开随句读，继续读上次的书。",
+      "Open ReadCloser and resume my book."
+    ],
+    "category": "Education & Research",
+    "logo": "./assets/logo.png",
+    "composerIcon": "./assets/icon.png",
+    "websiteURL": "https://github.com/davidcaiyou/readcloser",
+    "privacyPolicyURL": "https://github.com/davidcaiyou/readcloser/blob/main/docs/privacy-en.md",
+    "longDescription": "Read local EPUB books in Chinese, English, Japanese, French or Spanish. Choose a sentence to see its meaning groups, a simpler version, a translation or contextual notes. Save vocabulary with the original passage and export it as Markdown or CSV. Requires Python 3.11+ and a browser. Live help uses the signed-in Codex CLI and consumes Codex usage. Selected text, adjacent sentences, questions and reading preferences are sent to Codex. Background requests also include book and chapter details. Tested on macOS."
+  },
+  "requires_local_executor": true
 }

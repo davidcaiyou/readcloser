@@ -1,4 +1,8 @@
+<img src="plugin/assets/icon.png" width="80" alt="ReadCloser">
+
 # ReadCloser · 随句读
+
+[Privacy Policy](docs/privacy-en.md) · [隐私政策](docs/privacy-zh.md)
 
 **Read freely. Look closer.**  
 **随句读，随时精读。**
@@ -26,7 +30,7 @@ Start a new Codex conversation and say **Open ReadCloser**. Choose **Import EPUB
 
 Books are parsed locally. The bookshelf and reading position stay in your browser. Vocabulary and examples are stored in SQLite under `~/Documents/英文阅读助手/`. Live help uses your Codex quota and sends the selected sentence, up to one sentence on either side, any selected word or question, and language preferences. Context requests also include book and chapter metadata. No full book upload is needed.
 
-To run from a checkout without live AI, use `python3 -B plugin/reader.py --offline` and visit [the local reader](http://127.0.0.1:18746/). Preset help for the Hemingway sample uses EN → ZH, B1 and book-language-first definitions.
+To run from a checkout without live AI, use `python3 -B plugin/reader.py --offline` and visit [the local reader](http://127.0.0.1:18746/). Preset help for the original story *The Last Ferry* uses EN → ZH, B1 and book-language-first definitions.
 
 ## 从源码运行
 
@@ -46,7 +50,7 @@ python3 -B plugin/reader.py
 
 ## 试读
 
-点击 Nick sat down 开头的句子，按顺序读意群。点击分块中的单词查看语境释义，或选择简易英语、中文、语法、背景。追问只关联当前选句及相邻句，不含上次回答。用面板底部的「上一句」「下一句」切换选句。英语原文、中文辅助、B1、优先原文释词组合下，内置海明威八句的六种基础讲解可离线体验，指定单词和追问需要联网。
+点击[原创试读《The Last Ferry》的第二句](docs/readcloser-zh.png)，按顺序读意群。点击分块中的单词查看语境释义，或选择简易英语、中文、语法、背景。追问只关联当前选句及相邻句，不含上次回答。用面板底部的「上一句」「下一句」切换选句。英语原文、中文辅助、B1、优先原文释词组合下，内置原创短篇的八句的六种基础讲解可离线体验，指定单词和追问需要联网。
 
 ## 导入与隐私
 

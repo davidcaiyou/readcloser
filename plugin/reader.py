@@ -301,6 +301,8 @@ class Reader(BaseHTTPRequestHandler):
                 return self.send({'ipa': pronunciations().get(word, '')})
             if self.path=='/status':
                 return self.send(dict(reader='english-reader',ai=self.server.ai))
+            if self.path=='/icon.png':
+                return self.send((ROOT/'assets'/'icon.png').read_bytes(),mime='image/png')
             if self.path=='/demo':
                 return self.send(DEMO)
             if self.path=='/words':

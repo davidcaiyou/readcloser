@@ -182,7 +182,7 @@ Codex 暂时无法生成讲解，请检查网络和 codex login status。|Codex 
       const parent=node.parentElement;
       if (!parent || parent.closest(skip+',.v-jump,.v-ipa,#vocabBook option:not([value=""])')) return;
       if (parent.closest('#output') && !parent.closest('.activity')) return;
-      if (parent.closest('#items') && !/^(试读 · Big Two-Hearted River|切换至[日夜]间模式)$/.test(node.data) && !originals.has(node)) return;
+      if (parent.closest('#items') && !/^(试读 · The Last Ferry|切换至[日夜]间模式)$/.test(node.data) && !originals.has(node)) return;
       localize(node,'');
     } else if (node.nodeType===Node.ELEMENT_NODE && !node.closest(skip)) {
       for (const attr of attrs) localize(node,attr);

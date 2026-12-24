@@ -136,7 +136,7 @@ function options(title, rows) {
 $('#directory').onclick = () => book && options('目录', book.chapters.map((c,i) =>
   [(i+1)+'　'+chapterLabel(c.title),()=>render(i),i===state.index]));
 $('#library').onclick = async () => {
-  const rows = [['试读 · Big Two-Hearted River',()=>openBook('demo'),id==='demo']];
+  const rows = [['试读 · The Last Ferry',()=>openBook('demo'),id==='demo']];
   if (db) for (const key of await asPromise(store('books').getAllKeys())) {
     const meta = await asPromise(store('positions').get(key));
     rows.push([bookLabel(meta?.title || key),()=>openBook(key),key===id]);
