@@ -149,7 +149,7 @@ body:not(.collapsed) #modes{display:grid;grid-template-columns:repeat(3,minmax(0
 }
 
 .brand{display:flex;align-items:center;gap:10px;color:var(--green)}
-.brand>img{width:39px;height:39px}
+.brand>img{border-radius:22%;width:39px;height:39px}
 .brand strong{line-height:1.25}
 #slogan{display:block;font-size:12px;line-height:1.35;white-space:nowrap;color:var(--mute);margin-top:2px}
 @media(max-width:720px),(min-width:900px) and (max-width:1150px){
